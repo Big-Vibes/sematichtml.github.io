@@ -1,0 +1,235 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{ scroll-behavior: smooth; }
+
+body{
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    color: #333;
+    line-height: 1.5;
+    background: #ffffff;
+}
+
+#create-account{ scroll-margin-top: 140px; }
+
+/* Header at top */
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #fff;
+    border-bottom: 1px solid #eee;
+    z-index: 1000;
+}
+
+header .Logo{
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 24px; /* more space */
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+main{
+    max-width: 1100px;
+    margin: 120px auto 40px; /* leave more room for fixed header */
+    padding: 20px;
+    
+}
+header .Logo h1{
+    font-size: 1.25rem;
+    letter-spacing: 0.5px;
+}
+
+.logo-img{
+    height: 40px;
+    width: auto;
+    display: block;
+}
+
+/* Sections spacing */
+.MainBody, .MainBody2, .MainBody3, .MainBody4, .MainBody5{
+    margin-bottom: 56px; /* increased spacing */
+    border-bottom: 1px solid #eee;
+    padding-bottom: 40px;
+
+}
+
+.MainBody h1{
+    font-size: 1.8rem;
+    margin-bottom: 18px; /* more breathing room */
+}
+
+.MainBody2 h1, .MainBody3 h1, .MainBody4 h1, .MainBody5 h1{
+    margin-bottom: 12px;
+} 
+
+.MainBody h2{
+    margin-top: 8px;
+    color: #555;
+    font-size: 0.95rem; 
+    margin-bottom: 10px;
+    
+}
+
+.MainBody2 h2, .MainBody3 h2{
+    margin-top: 8px;
+    color: #555;
+    font-size: 0.95rem; /* smaller */
+} 
+.about .H2_About{
+    font-size: 1rem;
+    color: #444;
+    line-height: 1.6;
+}
+
+.Btn_MainBody{
+    padding: 10px 16px;
+    margin-right: 8px;
+    border: none;
+    background: #B5B5B5; /* primary button color */
+    color: #fff;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 150ms ease, transform 120ms ease, box-shadow 150ms ease;
+}
+
+.Btn_MainBody:hover{
+    background: #000;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.Btn_MainBody:focus{
+    outline: 3px solid rgba(18,18,19,0.18);
+    outline-offset: 3px;
+}
+
+/* Consistent media sizing and centering */
+.media{
+    display: block;
+    max-width: 640px;
+    width: 100%;
+    margin: 16px auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 12px; /* rounded corners */
+    overflow: hidden;
+    border: 1px solid #e9e9e9;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+/* Table styling for MainBody4 */
+.MainBody4 table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+    border: 1px solid #ddd;
+    background: #fff;
+}
+
+.MainBody4 th, .MainBody4 td{
+    border: 1px solid #ddd;
+    padding: 14px; /* increased padding */
+    text-align: left;
+} 
+
+.MainBody4 th{
+    background: #f7f7f7;
+}
+
+/* Form / MainBody5 styling */
+.MainBody5{
+    background: #fbfbfb;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* .MainBody5 form label{
+    display: block;
+    margin-bottom: 16px; 
+} */
+
+.MainBody5_form{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.MainBody5_form .form-row{
+    display: flex;
+    gap: 12px;
+}
+
+.MainBody5_form .form-row label{
+    flex: 1;
+    min-width: 0;
+    margin-bottom: 0; /* handled by the row gap */
+}
+
+.contact-method{
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+.MainBody5_form label{
+    display: block;
+    margin-bottom: 16px;
+}
+
+.MainBody5 input[type="text"], .MainBody5 input[type="email"], .MainBody5 input[type="tel"], .MainBody5 input[type="password"], .MainBody5 select, .MainBody5 textarea{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-top: 8px;
+    font-size: 0.95rem;
+}
+
+.MainBody5 textarea{
+    min-height: 140px;
+    resize: vertical;
+    box-shadow: inset 0 1px 2px rgba(0,0,0,0.03);
+}
+
+.MainBody5 input[type="submit"]{
+    background: #4CAF50;    
+    color: #fff;
+    padding: 10px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+/* Footer */
+.Footer{
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 60px; /* more separation */
+    border-top: 1px solid #eee;
+}
+
+/* Responsive tweaks */
+@media (max-width: 700px){
+    header .Logo{ padding: 10px 14px; }
+    .logo-img{ height: 28px; }
+    main{ margin-top: 130px; padding: 12px; }
+    .media{ max-width: 100%; aspect-ratio: 16/9; }
+
+    /* Stack form rows on small screens */
+    .MainBody5_form .form-row{ flex-direction: column; }
+}
