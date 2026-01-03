@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HtmlPractice</title>
+    <link rel="stylesheet" href="/Practice/index.css">
+</head>
+<body>
+    <header>
+        <div class="Logo">
+            <h1>Catty</h1>
+            <img class="logo-img" src="cat4.png" alt="Logo">
+        </div>
+    </header>
+
+        <main>
+            <div class="MainBody">
+                <h1> Order your cat feed today, And share the <br> love with the pussy </h1>
+                <h2 class="H2_MainBody">
+                    Get 20% off on your first order, Use Code: CATTY20, offer valid till 21st Jan 2026. <br>
+                    Use the new supper App to order your cat feed.
+                </h2>
+                <button class="Btn_MainBody">Order Now</button>
+                <a  href="#create-account">
+                   <button class="Btn_MainBody">Contact Us</button> 
+                </a>
+            </div>          
+            
+            <div class="MainBody2">
+                <h1 class="">Watch the latest cat Videos on this page</h1>
+                <h2 class="H2_MainBody">black, laced yello cat is the king of the colony, it is brazy and beutifull in it own content</h2>
+                <iframe class="media" src="https://www.youtube.com/embed/tgbNymZ7vqY" frameborder="0" allowfullscreen></iframe>
+            </div>
+
+             <div class="MainBody3">
+                <h1 class="">Tearapetic section with the cat training group</h1>
+                <h2 class="H2_MainBody">Cats can be the most affectionate and loving companions when properly trained and socialized. they are rebelous in nature but can be trained to be loving and affectionate.</h2>
+                <img class="media" src="medium-shot-women-enjoying-blue-matcha-home.jpg" alt="Tutoring Image">
+            </div>
+            <div class="MainBody4">
+                <h1 class=""> Timetable for cat feeding and grooming</h1>
+                <h2 class="H2_MainBody">Proper feeding and grooming are essential for maintaining a cat's health and well being.</h2>
+
+                <table>
+                    <tr>
+                        <th>Day</th>
+                        <th>Feeding Time</th>
+                        <th>Grooming Time</th>
+                    </tr>
+                    <tr>
+                        <td>Monday</td>
+                        <td>8:00 AM, 6:00 PM</td>
+                        <td>5:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Tuesday</td>
+                        <td>8:00 AM, 6:00 PM</td>
+                        <td>5:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Wednesday</td>
+                        <td>8:00 AM, 6:00 PM</td>
+                        <td>5:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Thursday</td>
+                        <td>8:00 AM, 6:00 PM</td>
+                        <td>5:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Friday</td>
+                        <td>8:00 AM, 6:00 PM</td>
+                        <td>5:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Saturday</td>
+                        <td>9:00 AM, 7:00 PM</td>
+                        <td>6:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Sunday</td>
+                        <td>9:00 AM, 7:00 PM</td>
+                        <td>6:00 PM</td>
+                    </tr>
+                </table>
+            </div>
+
+            <div id="create-account" class="MainBody5">
+                <h1>Create an account</h1>
+                <h2 class="H2_MainBody">Join our community today!</h2>
+
+                <form class="MainBody5_form">
+                    <div class="form-row">
+                        <label for="fname">First Name:
+                            <input type="text" id="fname" name="fname" placeholder="first name" minlength="10" maxlength="20" required>
+                        </label>
+
+                        <label for="lname">Last Name:
+                            <input type="text" id="lname" name="lname" placeholder="Last name" minlength="10" maxlength="20" required>
+                        </label>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="email">Email:
+                            <input type="email" id="email" name="email" placeholder="Email" required>
+                        </label>
+
+                        <label for="city">City:
+                            <select name="city" id="city_select">
+                                <option value="">-- Please City --</option>
+                                <option value="Sango">Sango</option>
+                                <option value="Sagamu">Sagamu</option>
+                                <option value="Oshogbo">Oshogbo</option>
+                                <option value="Ede">Ede</option>
+                                <option value="Ota">Ota</option>
+                            </select>
+                        </label>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="password">Password:
+                        <input type="password" id="password" name="password" placeholder="Password" required>
+                        
+
+                        <label for="Phone"> Phone Number:
+                            <input type="tel" id="number" name="number" placeholder="08012345678" maxlength="11" pattern="[0-9]{11}">
+                        </label>
+                    </div>
+
+                    <label for="message">Message:
+                        <textarea id="message" name="message" maxlength="500" rows="6" placeholder="Write your message... (max 500 characters)" required></textarea>
+                    </label>
+
+                    <fieldset class="contact-method">
+                        <legend>How should we contact you?</legend>
+                        <label for="contact_email">
+                            <input type="radio" id="contact_email" name="contact_method" value="email" required>
+                            Email
+                        </label>
+                        <label for="contact_phone">
+                            <input type="radio" id="contact_phone" name="contact_method" value="phone">
+                            Phone
+                        </label>
+                        <label for="Both">
+                            <input type="radio" id="Both" name="contact_method" value="Both">
+                            Both
+                        </label>
+                    </fieldset>
+
+                    <label for="referral">How did you hear about us?
+                        <select id="referral" name="referral" required>
+                            <option value="">-- Please choose --</option>
+                            <option value="social_media">Social Media</option>
+                            <option value="friend_family">Friend/Family</option>
+                            <option value="advertisement">Advertisement</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </label>
+
+                    <input type="submit" class="Submit_Btn Btn_MainBody" value="Submit">
+                </form>
+            </div>
+
+            <div class="about">
+                <h1>About Us</h1>
+                <h2 class="H2_About">At Catty, we are passionate about providing the best care and products for your feline friends. Our mission is to enhance the lives of cats and their owners through high-quality food, engaging content, and expert advice. Join us on this journey to celebrate the joy that cats bring into our lives!</h2>
+                
+            </div>
+        </main>
+
+
+        <div class="Footer">
+            <h2>© 2026 Abiodun Inaolaji. All rights reserved.</h2>      
+    </div>
+    
+</body>
+</html>
